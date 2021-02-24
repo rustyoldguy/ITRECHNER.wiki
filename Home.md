@@ -9,5 +9,5 @@ I hope it can be useful for metalworkers to simplify technical fits like
 
 28T7 or 15Z11 or 122H7 
 
-To calculate the size for screw threads like M10 can be used up to a diameter of 100m mm and a pitch up to 8mm.
+To calculate the size for screw threads like M10 can be used up to a diameter of 1000 mm and a pitch up to 8mm.
  # 
